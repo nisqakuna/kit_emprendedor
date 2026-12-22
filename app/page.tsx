@@ -7,10 +7,49 @@ import { MobileCta } from "@/components/MobileCta";
 import { Offer } from "@/components/Offer";
 import { SalesTools } from "@/components/SalesTools";
 import { Templates } from "@/components/Templates";
+import { CHECKOUT_URL, FAQ_ITEMS } from "@/data/content";
+
+const structuredData = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: "Kit Emprende con Invitaciones Digitales",
+    description:
+      "28 plantillas editables en Canva + guía de precios, 3 scripts de WhatsApp, 10 ideas de Reels y licencia comercial para vender invitaciones digitales.",
+    brand: {
+      "@type": "Brand",
+      name: "Nisqakuna",
+    },
+    offers: {
+      "@type": "Offer",
+      price: "14.90",
+      priceCurrency: "USD",
+      availability: "https://schema.org/InStock",
+      url: CHECKOUT_URL,
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQ_ITEMS.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  },
+];
 
 export default function HomePage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
+
       <a
         href="#contenido"
         className="fixed left-2.5 top-2.5 z-[200] -translate-y-[160%] rounded-[10px] bg-ink px-[18px] py-3 text-[0.9rem] font-semibold text-on-ink no-underline transition-transform duration-200 focus:translate-y-0 focus-visible:outline-on-ink"

@@ -7,6 +7,7 @@ export const WHATSAPP_NUMBER = '+51 925 504 751';
 export const WHATSAPP_URL =
   'https://wa.me/51925504751?text=Hola%2C%20tengo%20una%20duda%20sobre%20el%20Kit%20Emprende%20de%20Invitaciones%20Digitales';
 export const WHATSAPP_LABEL = WHATSAPP_NUMBER;
+export const TIKTOK_URL = "https://www.tiktok.com/@nisqakuna";
 
 // Purchase button copy, unified around the launch price.
 export const CTA_LABEL = 'Quiero el kit por $14.90';

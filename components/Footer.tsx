@@ -1,4 +1,4 @@
-import { WHATSAPP_LABEL, WHATSAPP_URL } from "@/data/content";
+import { TIKTOK_URL, WHATSAPP_LABEL, WHATSAPP_URL } from "@/data/content";
 
 export function Footer() {
   return (
@@ -36,8 +36,16 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="pt-5 text-[0.8rem] text-ink-faint">
+        <div className="flex flex-col items-start justify-between gap-2 pt-5 text-[0.8rem] text-ink-faint min-[601px]:flex-row min-[601px]:items-center">
           <p>© 2026 Nisqakuna</p>
+          <a
+            href={TIKTOK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-ink-faint no-underline underline-offset-4 transition-colors hover:text-accent hover:underline"
+          >
+            Ver más ejemplos en TikTok
+          </a>
         </div>
       </div>
     </footer>

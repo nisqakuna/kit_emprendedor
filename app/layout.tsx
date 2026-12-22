@@ -17,10 +17,70 @@ const manrope = Manrope({
   display: "swap",
 });
 
+const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
+const siteUrl = rawSiteUrl ? new URL(rawSiteUrl) : undefined;
+
+const SITE_TITLE =
+  "Kit Emprende con Invitaciones Digitales | 28 Plantillas en Canva · Nisqakuna";
+const SITE_DESCRIPTION =
+  "Empieza a vender invitaciones digitales aunque nunca hayas diseñado. 28 plantillas editables en Canva, guía de precios, scripts de WhatsApp, ideas de Reels y licencia comercial por $14.90 USD.";
+
 export const metadata: Metadata = {
-  title: "Kit Emprende con Invitaciones Digitales · Nisqakuna",
-  description:
-    "28 Plantillas Editables en Canva + Guía Práctica para Editar, Fijar Precios y Vender por WhatsApp. Producto digital de Nisqakuna.",
+  ...(siteUrl ? { metadataBase: siteUrl, alternates: { canonical: "/" } } : {}),
+  title: SITE_TITLE,
+  description: SITE_DESCRIPTION,
+  applicationName: "Kit Emprende · Nisqakuna",
+  keywords: [
+    "invitaciones digitales",
+    "plantillas invitaciones canva",
+    "kit emprende invitaciones digitales",
+    "emprender invitaciones digitales",
+    "invitaciones digitales boda canva",
+    "invitaciones digitales quinceañero",
+    "vender invitaciones por whatsapp",
+    "plantillas editables canva",
+    "nisqakuna",
+  ],
+  authors: [{ name: "Nisqakuna" }],
+  creator: "Nisqakuna",
+  publisher: "Nisqakuna",
+  category: "business",
+  formatDetection: {
+    telephone: false,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    locale: "es_PE",
+    siteName: "Nisqakuna",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    ...(siteUrl ? { url: "/" } : {}),
+    images: [
+      {
+        url: "/mockups/hero.webp",
+        width: 810,
+        height: 1440,
+        alt: "Kit Emprende con Invitaciones Digitales de Nisqakuna",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ["/mockups/hero.webp"],
+  },
 };
 
 export const viewport: Viewport = {
