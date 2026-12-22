@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --color-cream: #FCFAF7;
+  --color-cream-alt: #F6F1EC;
+  --color-ink: #211A1B;
+  --color-ink-soft: #5E5356;
+  --color-ink-faint: #766A6C;
+  --color-accent: #7A1F2B;
+  --color-accent-deep: #5C1520;
+  --color-accent-soft: #F5E9E9;
+  --color-line: #EAE2DB;
+  --color-line-strong: #D9CEC4;
+
+  --animate-panel-in: panel-in 0.32s ease both;
+  --animate-faq-in: faq-in 0.28s ease both;
+
+  @keyframes panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes faq-in {
+    from {
+      opacity: 0;
+      transform: translateY(-4px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-cormorant);
+
+  /* Theme-aware surface & control tokens (light values below, dark overrides further down). */
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-surface-muted: var(--surface-muted);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-on-cta: var(--on-cta);
+  --color-on-ink: var(--on-ink);
+  --color-gold: var(--gold);
+  --color-hero-blob: var(--hero-blob);
+}
+
+:root {
+  --header-h: 76px;
+  --gutter: 20px;
+
+  color-scheme: light;
+  --surface: #ffffff;
+  --surface-soft: rgb(255 255 255 / 0.55);
+  --surface-muted: rgb(255 255 255 / 0.6);
+  --cta: #7a1f2b;
+  --cta-hover: #5c1520;
+  --on-cta: #ffffff;
+  --on-ink: #ffffff;
+  --gold: #856428;
+  --hero-blob: #f2eae2;
+}
+
+/*
+ * Dark theme. The inline script in app/layout.tsx sets data-theme="dark" | "light"
+ * on <html> before paint (saved preference, otherwise the system preference).
+ * The media query is a fallback if that script cannot run.
+ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-cream: #121012;
+  --color-cream-alt: #1b171a;
+  --color-ink: #f5efea;
+  --color-ink-soft: #c9bcb6;
+  --color-ink-faint: #b8aaa4;
+  --color-accent: #e58a98;
+  --color-accent-deep: #f0a6b2;
+  --color-accent-soft: #33212a;
+  --color-line: rgb(245 239 234 / 0.12);
+  --color-line-strong: rgb(245 239 234 / 0.22);
+
+  --surface: #231e22;
+  --surface-soft: rgb(245 239 234 / 0.05);
+  --surface-muted: rgb(245 239 234 / 0.06);
+  --cta: #a83244;
+  --cta-hover: #b93a4d;
+  --on-cta: #ffffff;
+  --on-ink: #121012;
+  --gold: #d4af6a;
+  --hero-blob: #241c21;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --color-cream: #121012;
+    --color-cream-alt: #1b171a;
+    --color-ink: #f5efea;
+    --color-ink-soft: #c9bcb6;
+    --color-ink-faint: #b8aaa4;
+    --color-accent: #e58a98;
+    --color-accent-deep: #f0a6b2;
+    --color-accent-soft: #33212a;
+    --color-line: rgb(245 239 234 / 0.12);
+    --color-line-strong: rgb(245 239 234 / 0.22);
+
+    --surface: #231e22;
+    --surface-soft: rgb(245 239 234 / 0.05);
+    --surface-muted: rgb(245 239 234 / 0.06);
+    --cta: #a83244;
+    --cta-hover: #b93a4d;
+    --on-cta: #ffffff;
+    --on-ink: #121012;
+    --gold: #d4af6a;
+    --hero-blob: #241c21;
+  }
+}
+
+@media (max-width: 959px) {
+  :root {
+    --header-h: 64px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --gutter: 16px;
+  }
+}
+
+@utility container-page {
+  width: min(calc(100% - var(--gutter) * 2), 1120px);
+  margin-inline: auto;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 16px);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--on-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
