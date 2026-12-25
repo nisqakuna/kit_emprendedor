@@ -19,7 +19,7 @@ export function Templates() {
         <div className={sectionHeadClass}>
           <Kicker className="mb-[18px]">Las plantillas</Kicker>
           <h2 id="plantillas-title" className={sectionTitleClass}>
-            28 plantillas para 7 tipos de evento
+            Más de 1.000 plantillas para 7 tipos de evento
           </h2>
           <p className={sectionLeadClass}>
             Diseños listos para personalizar en los eventos con más demanda.

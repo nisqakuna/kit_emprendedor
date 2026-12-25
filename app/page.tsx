@@ -15,7 +15,7 @@ const structuredData = [
     "@type": "Product",
     name: "Kit Emprende con Invitaciones Digitales",
     description:
-      "28 plantillas editables en Canva + guía de precios, 3 scripts de WhatsApp, 10 ideas de Reels y licencia comercial para vender invitaciones digitales.",
+      "Más de 1.000 plantillas editables en Canva + guía de precios, 3 scripts de WhatsApp, 10 ideas de Reels y licencia comercial para vender invitaciones digitales.",
     brand: {
       "@type": "Brand",
       name: "Nisqakuna",
