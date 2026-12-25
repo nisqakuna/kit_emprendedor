@@ -39,8 +39,8 @@ export function Hero() {
             </h1>
 
             <p className="mt-5 max-w-[35em] text-[clamp(1rem,1.25vw,1.1rem)] leading-[1.7] text-ink-soft min-[481px]:mt-[26px] max-[639px]:mt-4 max-[480px]:mt-3.5 max-[480px]:leading-[1.6]">
-              28 Plantillas Editables en Canva + Guía Práctica para Editar, Fijar
-              Precios y Vender por WhatsApp.
+              Más de 1.000 Plantillas Editables en Canva + Guía Práctica para
+              Editar, Fijar Precios y Vender por WhatsApp.
             </p>
 
             <p className="mt-[18px] max-w-[36em] max-[480px]:mt-3 border-l-2 border-accent pl-4 text-[0.93rem] font-medium leading-[1.6] text-ink">

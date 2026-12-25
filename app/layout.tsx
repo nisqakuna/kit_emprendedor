@@ -21,9 +21,9 @@ const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
 const siteUrl = rawSiteUrl ? new URL(rawSiteUrl) : undefined;
 
 const SITE_TITLE =
-  "Kit Emprende con Invitaciones Digitales | 28 Plantillas en Canva · Nisqakuna";
+  "Kit Emprende con Invitaciones Digitales | Más de 1.000 Plantillas en Canva · Nisqakuna";
 const SITE_DESCRIPTION =
-  "Empieza a vender invitaciones digitales aunque nunca hayas diseñado. 28 plantillas editables en Canva, guía de precios, scripts de WhatsApp, ideas de Reels y licencia comercial por $14.90 USD.";
+  "Empieza a vender invitaciones digitales aunque nunca hayas diseñado. Más de 1.000 plantillas editables en Canva, guía de precios, scripts de WhatsApp, ideas de Reels y licencia comercial por $14.90 USD.";
 
 export const metadata: Metadata = {
   ...(siteUrl ? { metadataBase: siteUrl, alternates: { canonical: "/" } } : {}),
