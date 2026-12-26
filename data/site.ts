@@ -9,3 +9,6 @@ export const SITE_URL = new URL(
 );
 
 export const SITE_ORIGIN = SITE_URL.origin;
+
+/** Meta (Facebook) Pixel ID — also configured in Hotmart for Purchase events. */
+export const META_PIXEL_ID = "1216867534101616";

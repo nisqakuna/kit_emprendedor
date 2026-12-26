@@ -1,4 +1,8 @@
+"use client";
+
+import Link from "next/link";
 import { TIKTOK_URL, WHATSAPP_LABEL, WHATSAPP_URL } from "@/data/content";
+import { trackContact } from "@/lib/pixel";
 
 export function Footer() {
   return (
@@ -29,6 +33,7 @@ export function Footer() {
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={trackContact}
               className="inline-flex min-h-11 items-center border-b border-transparent text-[0.94rem] font-semibold text-accent no-underline hover:border-current"
             >
               {WHATSAPP_LABEL}
@@ -38,14 +43,22 @@ export function Footer() {
 
         <div className="flex flex-col items-start justify-between gap-2 pt-5 text-[0.8rem] text-ink-faint min-[601px]:flex-row min-[601px]:items-center">
           <p>© 2026 Nisqakuna</p>
-          <a
-            href={TIKTOK_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-ink-faint no-underline underline-offset-4 transition-colors hover:text-accent hover:underline"
-          >
-            Ver más ejemplos en TikTok
-          </a>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+            <Link
+              href="/privacidad"
+              className="text-ink-faint no-underline underline-offset-4 transition-colors hover:text-accent hover:underline"
+            >
+              Aviso de privacidad
+            </Link>
+            <a
+              href={TIKTOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-ink-faint no-underline underline-offset-4 transition-colors hover:text-accent hover:underline"
+            >
+              Ver más ejemplos en TikTok
+            </a>
+          </div>
         </div>
       </div>
     </footer>

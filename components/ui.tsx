@@ -1,5 +1,8 @@
+"use client";
+
 import type { ReactNode } from "react";
 import { CHECKOUT_URL } from "@/data/content";
+import { buildCheckoutUrl, trackCheckout } from "@/lib/pixel";
 import { Icon, type IconName } from "./Icon";
 
 export const sectionClass =
@@ -102,6 +105,10 @@ export function CtaLink({
       href={CHECKOUT_URL}
       target={isExternalCheckout ? "_blank" : undefined}
       rel={isExternalCheckout ? "noopener noreferrer" : undefined}
+      onClick={(event) => {
+        event.currentTarget.href = buildCheckoutUrl();
+        trackCheckout();
+      }}
       className={`group inline-flex items-center justify-center gap-2.5 rounded-full border border-cta bg-cta font-sans font-bold leading-[1.2] tracking-[0.005em] text-on-cta no-underline transition-[background-color,border-color,transform,box-shadow] duration-200 hover:border-cta-hover hover:bg-cta-hover ${CTA_SIZES[size]} ${hoverMotion} ${
         block ? "mx-auto w-full max-w-[400px]" : ""
       } ${className}`}
