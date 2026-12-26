@@ -27,7 +27,7 @@ export function MockupCover({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={category.imageSrc}
-          alt={`Mockup de plantillas de ${category.label}`}
+          alt={`Ejemplo de invitación de ${category.label} editable en Canva`}
           decoding="async"
           className="absolute inset-0 h-full w-full object-contain"
         />
@@ -44,7 +44,7 @@ export function MockupCover({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={category.imageSrc}
-          alt={`Mockup de plantillas de ${category.label}`}
+          alt={`Ejemplo de invitación de ${category.label} editable en Canva`}
           loading="lazy"
           decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
