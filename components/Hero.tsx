@@ -96,11 +96,7 @@ export function Hero() {
                 />
               </div>
             ) : (
-            <div
-              role="img"
-              aria-label={`Mockup de tres invitaciones digitales en celular: ${HERO_PHONES.center.alt}, ${HERO_PHONES.left.alt} y ${HERO_PHONES.right.alt}`}
-              className="relative aspect-[0.94] w-full"
-            >
+            <div className="relative aspect-[0.94] w-full">
               <span
                 aria-hidden="true"
                 className="absolute inset-[5%_2%_7%_6%] z-0 bg-hero-blob [border-radius:48%_52%_46%_54%/42%_46%_54%_58%]"
@@ -111,14 +107,14 @@ export function Hero() {
               />
 
               <div
-                aria-hidden="true"
                 className={`${phoneClass} left-0 top-[20%] z-20 w-[35.5%] origin-[80%_85%] rotate-[-7deg] max-[600px]:left-[4.5%] max-[600px]:w-[29%] max-[600px]:rotate-[-4.5deg]`}
               >
                 <div className={screenClass}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={HERO_PHONES.left.src}
-                    alt=""
+                    alt={HERO_PHONES.left.alt}
+                    loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                   <span className={notchClass} />
@@ -126,14 +122,14 @@ export function Hero() {
               </div>
 
               <div
-                aria-hidden="true"
                 className={`${phoneClass} right-0 top-[34%] z-10 w-[34.5%] origin-[20%_85%] rotate-[7deg] max-[600px]:right-[4.5%] max-[600px]:w-[29%] max-[600px]:rotate-[4.5deg]`}
               >
                 <div className={screenClass}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={HERO_PHONES.right.src}
-                    alt=""
+                    alt={HERO_PHONES.right.alt}
+                    loading="lazy"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                   <span className={notchClass} />
@@ -141,14 +137,14 @@ export function Hero() {
               </div>
 
               <div
-                aria-hidden="true"
                 className={`${phoneClass} left-[28.5%] top-[1.5%] z-30 w-[43%] max-[600px]:left-[30%] max-[600px]:w-[38%]`}
               >
                 <div className={screenClass}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={HERO_PHONES.center.src}
-                    alt=""
+                    alt={HERO_PHONES.center.alt}
+                    fetchPriority="high"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                   <span className={notchClass} />

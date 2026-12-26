@@ -37,15 +37,15 @@ export const HERO_PHONES: {
   right: HeroPhone;
 } = {
   left: {
-    src: "/mockups/hero-1.webp",
+    src: "/mockups/invitacion-quinceanera-rosadas.webp",
     alt: "invitación de quinceañero con fotos y rosas rosadas",
   },
   center: {
-    src: "/mockups/hero.webp",
+    src: "/mockups/invitacion-boda-borgona.webp",
     alt: "invitación de boda Belén y Javier en tonos borgoña",
   },
   right: {
-    src: "/mockups/hero-2.webp",
+    src: "/mockups/invitacion-recepcion-olas-marinas.webp",
     alt: "invitación de recepción Olas Marinas con foto de pareja",
   },
 };
@@ -151,7 +151,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     count: 180,
     coverTitle: "Bodas",
     cover: { bg: "#F7F2E9", ink: "#1E2C46", accent: "#856428" },
-    imageSrc: "/mockups/boda.webp",
+    imageSrc: "/mockups/mockup-boda.webp",
     templates: [
       "Boda Tonos Azul y Dorado",
       "Boda Dorado y Perla",
@@ -168,7 +168,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     count: 2,
     coverTitle: "Compromisos",
     cover: { bg: "#EFE5D8", ink: "#4A3A2E", accent: "#7F5C34" },
-    imageSrc: "/mockups/compromiso.webp",
+    imageSrc: "/mockups/mockup-compromiso.webp",
     templates: [
       "Compromiso Beige, Champagne y Dorado",
       "Compromiso Color Vino y Nude",
@@ -182,7 +182,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     coverTitle: "Cumpleaños",
     coverEmphasis: "adultos",
     cover: { bg: "#6A1D28", ink: "#F9EFE1", accent: "#D9B57C" },
-    imageSrc: "/mockups/cumple-adulto-1.webp",
+    imageSrc: "/mockups/mockup-cumpleanos-adultos.webp",
     templates: [
       "Cumpleaños 80 Azul Celeste y Dorado",
       "Cumpleaños 50 Rojo Vino",
@@ -198,7 +198,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     count: 5,
     coverTitle: "Quinceañeros",
     cover: { bg: "#6B1E2A", ink: "#FAF0E2", accent: "#D6B17A" },
-    imageSrc: "/mockups/quinceanero.webp",
+    imageSrc: "/mockups/mockup-quinceaneros.webp",
     templates: [
       "Quinceañero Rojo Borgoña y Dorado",
       "Quinceañero Azul Noche y Plateado",
@@ -213,7 +213,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     coverTitle: "Cumpleaños",
     coverEmphasis: "infantiles",
     cover: { bg: "#E9EFE6", ink: "#33463C", accent: "#9A4E58" },
-    imageSrc: "/mockups/cumple-infantil.webp",
+    imageSrc: "/mockups/mockup-cumpleanos-infantiles.webp",
     templates: [
       "Cumpleaños Conejita",
       "Jardín Animado",
@@ -229,7 +229,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     count: 3,
     coverTitle: "Baby shower",
     cover: { bg: "#F6E8E3", ink: "#5B2B32", accent: "#8E4E55" },
-    imageSrc: "/mockups/baby-shower.webp",
+    imageSrc: "/mockups/mockup-baby-shower.webp",
     templates: [
       "Baby Shower Rosado Conejita",
       "Baby Shower Osita",
@@ -243,7 +243,7 @@ export const TEMPLATE_CATEGORIES: TemplateCategory[] = [
     count: 5,
     coverTitle: "Otros",
     coverEmphasis: "eventos",
-    imageSrc: "/mockups/misa.webp",
+    imageSrc: "/mockups/mockup-otros-eventos.webp",
     cover: { bg: "#F8F1E7", ink: "#6A1D28", accent: "#85622E" },
     templates: [
       "Boda y Bautizo Rojo Vino y Dorado",

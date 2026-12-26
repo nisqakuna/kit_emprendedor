@@ -8,6 +8,7 @@ import { Offer } from "@/components/Offer";
 import { SalesTools } from "@/components/SalesTools";
 import { Templates } from "@/components/Templates";
 import { CHECKOUT_URL, FAQ_ITEMS } from "@/data/content";
+import { SITE_URL } from "@/data/site";
 
 const structuredData = [
   {
@@ -27,6 +28,13 @@ const structuredData = [
       availability: "https://schema.org/InStock",
       url: CHECKOUT_URL,
     },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Nisqakuna",
+    url: SITE_URL.href,
+    logo: new URL("/icon.svg", SITE_URL).href,
   },
   {
     "@context": "https://schema.org",

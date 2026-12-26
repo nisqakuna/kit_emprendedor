@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { SITE_URL } from "@/data/site";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -17,16 +18,14 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();
-const siteUrl = rawSiteUrl ? new URL(rawSiteUrl) : undefined;
-
 const SITE_TITLE =
-  "Kit Emprende con Invitaciones Digitales | Más de 1.000 Plantillas en Canva · Nisqakuna";
+  "Kit Emprende: vende invitaciones digitales en Canva";
 const SITE_DESCRIPTION =
-  "Empieza a vender invitaciones digitales aunque nunca hayas diseñado. Más de 1.000 plantillas editables en Canva, guía de precios, scripts de WhatsApp, ideas de Reels y licencia comercial por $14.90 USD.";
+  "Aprende a vender invitaciones digitales: +1.000 plantillas en Canva, guía de precios y scripts de WhatsApp. Pago único $14.90.";
 
 export const metadata: Metadata = {
-  ...(siteUrl ? { metadataBase: siteUrl, alternates: { canonical: "/" } } : {}),
+  metadataBase: SITE_URL,
+  alternates: { canonical: "/" },
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   applicationName: "Kit Emprende · Nisqakuna",
@@ -65,13 +64,13 @@ export const metadata: Metadata = {
     siteName: "Nisqakuna",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    ...(siteUrl ? { url: "/" } : {}),
+    url: "/",
     images: [
       {
-        url: "/mockups/hero.webp",
-        width: 810,
-        height: 1440,
-        alt: "Kit Emprende con Invitaciones Digitales de Nisqakuna",
+        url: "/og/og-kit-emprende.png",
+        width: 1200,
+        height: 630,
+        alt: "Kit Emprende con Invitaciones Digitales de Nisqakuna: más de 1.000 plantillas editables en Canva",
       },
     ],
   },
@@ -79,7 +78,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/mockups/hero.webp"],
+    images: ["/og/og-kit-emprende.png"],
   },
 };
 
